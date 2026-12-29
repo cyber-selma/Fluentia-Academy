@@ -20,7 +20,7 @@ Built with React (Vite), Tailwind CSS and Supabase.
 You need [Node.js](https://nodejs.org) and [Git](https://git-scm.com) installed.
  
 ```bash
-git clone https://github.com/selma-byte/Fluentia-Academy.git
+git clone https://github.com/cyber-selma/Fluentia-Academy.git
 cd Fluentia-Academy
 npm install
 npm run dev
@@ -35,5 +35,6 @@ Then open `http://localhost:5173` in your browser.
 - Marwa Hammoudi
 - Selma Harboula
 - Malak Kehal
-**Supervisor:** Dr. El Hillali Kerkouche
+
+**Supervisor:** El Hillali Kerkouche
  
